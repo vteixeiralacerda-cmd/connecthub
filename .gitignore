@@ -36,3 +36,4 @@ flores-cia/
 .agents/
 opencode.json
 skills-lock.json
+.vercel
