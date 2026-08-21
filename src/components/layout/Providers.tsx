@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { Toaster } from "react-hot-toast";
+import { Toaster } from "sonner";
 
 type ThemePreference = "light" | "dark" | "system";
 
@@ -48,31 +48,9 @@ export function Providers({ children }: { children: React.ReactNode }) {
       {children}
       <Toaster
         position="top-right"
-        toastOptions={{
-          duration: 4000,
-          style: {
-            background: "#ffffff",
-            color: "#171717",
-            border: "1px solid #eeeeee",
-            borderRadius: "0.75rem",
-            boxShadow:
-              "0 4px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 30px -5px rgba(0, 0, 0, 0.06)",
-            fontSize: "0.875rem",
-            fontWeight: 500,
-          },
-          success: {
-            iconTheme: {
-              primary: "#4caf50",
-              secondary: "#ffffff",
-            },
-          },
-          error: {
-            iconTheme: {
-              primary: "#f44336",
-              secondary: "#ffffff",
-            },
-          },
-        }}
+        richColors
+        closeButton
+        duration={4000}
       />
     </>
   );

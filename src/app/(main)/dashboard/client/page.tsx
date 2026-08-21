@@ -24,7 +24,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { cn, formatCurrency } from "@/lib/utils";
-import toast from "react-hot-toast";
+import { toast } from "sonner";
 
 interface StatItem {
   label: string;

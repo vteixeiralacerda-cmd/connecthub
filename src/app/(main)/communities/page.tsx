@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import toast from "react-hot-toast";
+import { toast } from "sonner";
 import { Check, Flame, Plus, Search, SearchX, Sparkles, Users } from "lucide-react";
 import { AppLayout } from "@/components/layout/app-layout";
 import { Avatar } from "@/components/ui/avatar";
